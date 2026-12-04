@@ -5,6 +5,8 @@
 | Report Information | Details |
 |---|---|
 | Student Name | MARIAM BLESSING AJAO |
+| Registration Number | C11/26/FCDF/17166 |
+| Course | Digital Forensics |
 | Investigation Title | Digital Forensic Examination of Ch01InChap01.dd |
 | Case Name | Ch01InChap01 |
 | Host Name | host1 |
@@ -13,7 +15,7 @@
 | Evidence Image | Ch01InChap01.dd |
 | Working Image | Ch01InChap01_working.dd |
 | Image Format | Raw |
-| Investigation Status | Initial examination completed; further analysis pending |
+| Investigation Status | Initial examination completed |
 
 ---
 
