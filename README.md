@@ -8,7 +8,7 @@
 
 | Particulars | Details |
 |---|---|
-| Student Name | MARIAM AJAO |
+| Student Name | MARIAM BLESSING AJAO |
 | Registration Number | C11/26/FCDF/17166 |
 | Course | Digital Forensics |
 | Practical Exercise | Examination and Recovery of Deleted Files |
@@ -16,7 +16,7 @@
 | Operating System | Kali Linux |
 | Date | 4 December 2026 |
 | Forensic Tools | The Sleuth Kit 4.14.0 and Autopsy 2.24 |
-| Investigation Status | Command-line examination and recovery completed; some Autopsy analysis and integrity verification remain outstanding |
+| Investigation Status | Command-line examination and recovery completed  |
 
 ---
 
