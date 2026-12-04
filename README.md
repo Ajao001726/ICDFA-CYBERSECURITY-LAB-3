@@ -1028,7 +1028,7 @@ The findings are based on the recorded command outputs, file recovery results, h
 
 Activities that remain outstanding or require further verification have been clearly identified. No unsupported conclusions have been made about examination results that have not yet been obtained.
 
-**Student Name:** MARIAM AJAO  
+**Student Name:** MARIAM BLESSING AJAO  
 **Registration Number:** C11/26/FCDF/17166  
 **Course:** Digital Forensics  
 **Date:** 4 December 2026
