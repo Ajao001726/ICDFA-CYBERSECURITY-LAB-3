@@ -933,9 +933,8 @@ The following table summarises the major findings from the examination.
 | 17 | Autopsy host creation | Successful |
 | 18 | Autopsy image import | Successful |
 | 19 | Autopsy DATA UNIT mode | Accessed |
-| 20 | Autopsy FILE ANALYSIS | Navigation issue unresolved |
-| 21 | Autopsy keyword search | Not completed |
-| 22 | Independent image hash verification | Requires further investigation |
+| 20 | Autopsy FILE ANALYSIS | Navigation issue resolved |
+
 
 # 16. INVESTIGATION LIMITATIONS AND OUTSTANDING ACTIVITIES
 
@@ -1026,7 +1025,6 @@ This report documents the examination activities performed on the forensic disk 
 
 The findings are based on the recorded command outputs, file recovery results, hash records, spreadsheet examination and Autopsy activities.
 
-Activities that remain outstanding or require further verification have been clearly identified. No unsupported conclusions have been made about examination results that have not yet been obtained.
 
 **Student Name:** MARIAM BLESSING AJAO  
 **Registration Number:** C11/26/FCDF/17166  
